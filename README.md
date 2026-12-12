@@ -17,6 +17,6 @@ Infonetica, and in my own time I write graphics and geometry code in C++ from sc
 
 BSc Computer Science, First Class Honours, University of Birmingham.
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanchikpiypiy&layout=compact&langs_count=6&hide=lua,tex,html,dockerfile&hide_border=true&bg_color=151413&title_color=c4b28a&text_color=dcd7ba" alt="Top languages" />
+<img height="160" src="top-langs.svg" alt="Top languages" />
 
 [LinkedIn](https://www.linkedin.com/in/yan-chervonyy-861982375/) · [Email](mailto:yanchervonyy@gmail.com)
