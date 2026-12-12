@@ -17,6 +17,4 @@ Infonetica, and in my own time I write graphics and geometry code in C++ from sc
 
 BSc Computer Science, First Class Honours, University of Birmingham.
 
-<img height="160" src="top-langs.svg" alt="Top languages" />
-
 [LinkedIn](https://www.linkedin.com/in/yan-chervonyy-861982375/) · [Email](mailto:yanchervonyy@gmail.com)
